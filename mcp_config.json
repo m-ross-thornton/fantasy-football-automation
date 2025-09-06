@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "yahoo-fantasy-football": {
+      "command": "/Users/ross/Projects/ff_project/.venv/bin/python",
+      "args": ["/Users/ross/Projects/ff_project/ff_mcp_server.py"],
+      "env": {
+        "PYTHONPATH": "/Users/ross/Projects/ff_project"
+      }
+    }
+  }
+}

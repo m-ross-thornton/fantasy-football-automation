@@ -1,0 +1,42 @@
+🏈 NFL Game Alert - {{AWAY_TEAM}} @ {{HOME_TEAM}}
+
+Game starting in 1 hour!
+📅 Date: {{DATE}}
+⏰ Time: {{TIME_PST}} PST
+📺 TV: {{TV_NETWORK}}
+🏟️ Matchup: {{AWAY_TEAM}} at {{HOME_TEAM}}
+
+Fantasy Football Action Plan:
+Execute the following analysis AND take appropriate actions:
+
+REQUIRED ACTIONS:
+1. Use team_management action "roster" to check my current lineup AND bench
+2. Use team_management action "matchup" to see my weekly opponent
+3. Use player_research action "injury_report" for last-minute updates
+4. Use player_research action "news" for breaking developments
+5. **Use player_research action "available" to check ALL available free agents**
+6. **Use player_research action "trending" to identify waiver wire targets**
+
+PLAYER COMPARISON ANALYSIS:
+For players in this specific game:
+7. Use player_research action "analysis" for my current roster players
+8. Use player_research action "analysis" for available free agents at same positions
+9. **Compare my bench players vs available free agents for upgrade opportunities**
+10. **Cross-reference available players against my current starters for potential improvements**
+
+EXECUTE DECISIONS BASED ON FINDINGS:
+- If available free agent > current starter → **Execute team_management "add_player" + "lineup" changes**
+- If available free agent > current bench → **Execute team_management "add_player" + "drop_player"**
+- If my bench player > current starter → **Execute team_management "lineup" adjustment**
+- If injury concerns for a starter → **Execute immediate replacement via "lineup" adjustment**
+- If better waiver options exist → **Execute team_management "waiver_claim"**
+
+DECISION FRAMEWORK:
+- Weather/game script concerns → Execute proactive moves with available alternatives
+- Late-breaking news → Execute rapid roster adjustments
+- Matchup advantages → Prioritize available players with favorable situations
+- **Always check if free agents offer better floor/ceiling than current options**
+
+Don't just analyze current roster - ACTIVELY SCOUT and EXECUTE upgrades from the available player pool. Make all necessary adds, drops, lineup changes, and waiver claims to optimize my roster for this week.
+
+Provide a summary of all actions taken and available players considered.

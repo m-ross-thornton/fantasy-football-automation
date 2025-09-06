@@ -1,0 +1,1019 @@
+player_id,name,position_type,eligible_positions,percent_owned,status,team
+7200,Aaron Rodgers,O,['QB'],13,,Pittsburgh Steelers
+8432,Nick Folk,K,['K'],1,,New York Jets
+8795,Joe Flacco,O,['QB'],3,,Cleveland Browns
+8937,Josh Johnson,O,['QB'],0,,Washington Commanders
+9265,Matthew Stafford,O,['QB'],28,Q,Los Angeles Rams
+9526,Graham Gano,K,['K'],1,,New York Giants
+24822,Andy Dalton,O,['QB'],0,Q,Carolina Panthers
+24967,Tyrod Taylor,O,['QB'],0,Q,New York Jets
+25785,Russell Wilson,O,['QB'],5,,New York Giants
+25812,Kirk Cousins,O,['QB'],2,,Atlanta Falcons
+26483,Case Keenum,O,['QB'],0,Q,Chicago Bears
+26534,Justin Tucker,K,['K'],3,SUSP,Baltimore Ravens
+26650,DeAndre Hopkins,O,"['WR', 'W/R/T']",11,Q,Baltimore Ravens
+26658,Zach Ertz,O,"['TE', 'W/R/T']",48,,Washington Commanders
+26662,Geno Smith,O,['QB'],20,,Las Vegas Raiders
+26664,Robert Woods,O,"['WR', 'W/R/T']",0,,Pittsburgh Steelers
+26686,Travis Kelce,O,"['TE', 'W/R/T']",99,,Kansas City Chiefs
+26699,Keenan Allen,O,"['WR', 'W/R/T']",34,,Los Angeles Chargers
+26753,Kyle Juszczyk,O,"['RB', 'W/R/T']",0,,San Francisco 49ers
+26800,Dustin Hopkins,K,['K'],0,,Cleveland Browns
+27120,Brandon McManus,K,['K'],5,,Green Bay Packers
+27277,Adam Thielen,O,"['WR', 'W/R/T']",18,,Carolina Panthers
+27535,Mike Evans,O,"['WR', 'W/R/T']",99,,Tampa Bay Buccaneers
+27548,Brandin Cooks,O,"['WR', 'W/R/T']",1,,New Orleans Saints
+27560,Teddy Bridgewater,O,['QB'],0,,Tampa Bay Buccaneers
+27581,Davante Adams,O,"['WR', 'W/R/T']",98,,Los Angeles Rams
+27590,Jimmy Garoppolo,O,['QB'],1,,Los Angeles Rams
+28188,Chris Boswell,K,['K'],89,,Pittsburgh Steelers
+28227,Cairo Santos,K,['K'],2,,Chicago Bears
+28365,Chris Manhertz,O,"['TE', 'W/R/T']",0,,New York Giants
+28378,Jason Myers,K,['K'],3,,Seattle Seahawks
+28389,Jameis Winston,O,['QB'],1,,New York Giants
+28390,Marcus Mariota,O,['QB'],0,Q,Washington Commanders
+28417,Phillip Dorsett,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+28457,Tyler Lockett,O,"['WR', 'W/R/T']",3,,Tennessee Titans
+28534,Stefon Diggs,O,"['WR', 'W/R/T']",87,Q,New England Patriots
+28556,Michael Burton,O,"['RB', 'W/R/T']",0,Q,Denver Broncos
+28592,Darren Waller,O,"['TE', 'W/R/T']",16,,Miami Dolphins
+28638,Trevor Siemian,O,['QB'],0,,Tennessee Titans
+28654,Raheem Mostert,O,"['RB', 'W/R/T']",3,,Las Vegas Raiders
+28839,Taylor Heinicke,O,['QB'],0,,Los Angeles Chargers
+28947,DeAndre Carter,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+29235,Jared Goff,O,['QB'],87,,Detroit Lions
+29257,Laquon Treadwell,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+29269,Hunter Henry,O,"['TE', 'W/R/T']",62,,New England Patriots
+29274,Sterling Shepard,O,"['WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+29279,Derrick Henry,O,"['RB', 'W/R/T']",100,,Baltimore Ravens
+29315,Austin Hooper,O,"['TE', 'W/R/T']",0,,New England Patriots
+29325,Jacoby Brissett,O,['QB'],0,,Arizona Cardinals
+29328,Nick Vannett,O,"['TE', 'W/R/T']",0,,Minnesota Vikings
+29341,Chris Moore,O,"['WR', 'W/R/T']",0,,Washington Commanders
+29344,Tyler Higbee,O,"['TE', 'W/R/T']",3,,Los Angeles Rams
+29360,Demarcus Robinson,O,"['WR', 'W/R/T']",1,SUSP,San Francisco 49ers
+29369,Dak Prescott,O,['QB'],91,,Dallas Cowboys
+29399,Tyreek Hill,O,"['WR', 'W/R/T']",99,Q,Miami Dolphins
+29421,Nate Sudfeld,O,['QB'],0,,Detroit Lions
+29435,Brandon Allen,O,['QB'],0,,Tennessee Titans
+29631,Kalif Raymond,O,"['WR', 'W/R/T']",0,,Detroit Lions
+29754,Wil Lutz,K,['K'],79,,Denver Broncos
+29785,Robbie Chosen,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+29792,Ka'imi Fairbairn,K,['K'],91,,Houston Texans
+29951,C.J. Ham,O,"['RB', 'W/R/T']",0,,Minnesota Vikings
+30112,Mo Alie-Cox,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+30115,Mitchell Trubisky,O,['QB'],0,,Buffalo Bills
+30121,Christian McCaffrey,O,"['RB', 'W/R/T']",100,,San Francisco 49ers
+30123,Patrick Mahomes,O,['QB'],99,,Kansas City Chiefs
+30125,Deshaun Watson,O,"['QB', 'IR']",1,PUP-P,Cleveland Browns
+30136,Evan Engram,O,"['TE', 'W/R/T']",94,,Denver Broncos
+30142,David Njoku,O,"['TE', 'W/R/T']",95,,Cleveland Browns
+30150,Zay Jones,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+30153,Curtis Samuel,O,"['WR', 'W/R/T']",0,Q,Buffalo Bills
+30161,Joe Mixon,O,"['RB', 'W/R/T', 'IR']",90,NFI-A,Houston Texans
+30175,JuJu Smith-Schuster,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+30180,Alvin Kamara,O,"['RB', 'W/R/T']",97,,New Orleans Saints
+30182,Cooper Kupp,O,"['WR', 'W/R/T']",82,,Seattle Seahawks
+30197,Chris Godwin,O,"['WR', 'W/R/T', 'IR']",82,PUP-P,Tampa Bay Buccaneers
+30199,Kareem Hunt,O,"['RB', 'W/R/T']",11,Q,Kansas City Chiefs
+30213,Jonnu Smith,O,"['TE', 'W/R/T']",54,Q,Pittsburgh Steelers
+30218,James Conner,O,"['RB', 'W/R/T']",96,,Arizona Cardinals
+30227,Samaje Perine,O,"['RB', 'W/R/T']",0,,Cincinnati Bengals
+30230,Josh Reynolds,O,"['WR', 'W/R/T']",0,,New York Jets
+30231,Mack Hollins,O,"['WR', 'W/R/T']",0,,New England Patriots
+30248,Joshua Dobbs,O,['QB'],0,,New England Patriots
+30259,George Kittle,O,"['TE', 'W/R/T']",100,,San Francisco 49ers
+30266,Jake Elliott,K,['K'],44,,Philadelphia Eagles
+30275,Jeremy McNichols,O,"['RB', 'W/R/T']",0,,Washington Commanders
+30278,Jamal Agnew,O,"['WR', 'W/R/T']",0,Q,Atlanta Falcons
+30287,Eric Saubert,O,"['TE', 'W/R/T']",0,,Seattle Seahawks
+30290,Trent Taylor,O,"['WR', 'W/R/T', 'IR']",0,IR,San Francisco 49ers
+30295,Aaron Jones Sr.,O,"['RB', 'W/R/T']",92,,Minnesota Vikings
+30339,David Moore,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+30346,Harrison Butker,K,['K'],73,,Kansas City Chiefs
+30352,Noah Brown,O,"['WR', 'W/R/T']",0,Q,Washington Commanders
+30373,Johnny Mundt,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+30423,Austin Ekeler,O,"['RB', 'W/R/T']",38,,Washington Commanders
+30426,Younghoe Koo,K,['K'],21,,Atlanta Falcons
+30502,Zach Pascal,O,"['WR', 'W/R/T']",0,,New York Giants
+30511,Tim Patrick,O,"['WR', 'W/R/T']",0,,Detroit Lions
+30551,Kendrick Bourne,O,"['WR', 'W/R/T']",0,Q,New England Patriots
+30563,Nick Mullens,O,['QB'],0,,Jacksonville Jaguars
+30592,Patrick Ricard,O,"['RB', 'W/R/T']",0,,Baltimore Ravens
+30614,Taysom Hill,O,"['TE', 'W/R/T', 'IR']",3,PUP-P,New Orleans Saints
+30627,Pharaoh Brown,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+30777,Robert Tonyan,O,"['TE', 'W/R/T']",0,,Kansas City Chiefs
+30788,Cooper Rush,O,['QB'],0,,Baltimore Ravens
+30860,Dare Ogunbowale,O,"['RB', 'W/R/T']",0,,Houston Texans
+30955,River Cracraft,O,"['WR', 'W/R/T']",0,,Washington Commanders
+30971,Baker Mayfield,O,['QB'],97,,Tampa Bay Buccaneers
+30972,Saquon Barkley,O,"['RB', 'W/R/T']",100,,Philadelphia Eagles
+30973,Sam Darnold,O,['QB'],14,,Seattle Seahawks
+30977,Josh Allen,O,['QB'],100,,Buffalo Bills
+30994,DJ Moore,O,"['WR', 'W/R/T']",95,,Chicago Bears
+30996,Calvin Ridley,O,"['WR', 'W/R/T']",92,Q,Tennessee Titans
+31002,Lamar Jackson,O,['QB'],100,Q,Baltimore Ravens
+31005,Nick Chubb,O,"['RB', 'W/R/T']",41,,Houston Texans
+31010,Courtland Sutton,O,"['WR', 'W/R/T']",95,,Denver Broncos
+31012,Mike Gesicki,O,"['TE', 'W/R/T']",12,Q,Cincinnati Bengals
+31014,Dante Pettis,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+31017,Christian Kirk,O,"['WR', 'W/R/T']",29,,Houston Texans
+31019,Dallas Goedert,O,"['TE', 'W/R/T']",84,Q,Philadelphia Eagles
+31021,Anthony Miller,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+31041,Royce Freeman,O,"['RB', 'W/R/T']",0,,Chicago Bears
+31046,Mason Rudolph,O,['QB'],0,,Pittsburgh Steelers
+31051,Michael Gallup,O,"['WR', 'W/R/T']",0,,Washington Commanders
+31056,Mark Andrews,O,"['TE', 'W/R/T']",98,,Baltimore Ravens
+31071,Ian Thomas,O,"['TE', 'W/R/T']",0,,Las Vegas Raiders
+31074,Nyheim Miller-Hines,O,"['RB', 'W/R/T']",0,,Los Angeles Chargers
+31090,Will Dissly,O,"['TE', 'W/R/T']",1,,Los Angeles Chargers
+31093,Durham Smythe,O,"['TE', 'W/R/T']",0,,Chicago Bears
+31107,Dalton Schultz,O,"['TE', 'W/R/T']",5,,Houston Texans
+31114,Justin Watson,O,"['WR', 'W/R/T']",0,,Houston Texans
+31127,Tyler Conklin,O,"['TE', 'W/R/T']",1,,Los Angeles Chargers
+31137,Daniel Carlson,K,['K'],13,,Las Vegas Raiders
+31141,Mike White,O,['QB'],0,,Buffalo Bills
+31144,Marquez Valdes-Scantling,O,"['WR', 'W/R/T']",1,,Seattle Seahawks
+31155,Deon Cain,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+31157,Ray-Ray McCloud III,O,"['WR', 'W/R/T']",1,,Atlanta Falcons
+31164,Russell Gage Jr.,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+31178,Cedrick Wilson Jr.,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+31180,Braxton Berrios,O,"['WR', 'W/R/T']",0,,Houston Texans
+31199,Jason Sanders,K,['K'],37,,Miami Dolphins
+31219,Logan Woodside,O,['QB'],0,,Pittsburgh Steelers
+31228,Mike Boone,O,"['RB', 'W/R/T']",0,,Miami Dolphins
+31257,Tanner Hudson,O,"['TE', 'W/R/T']",0,,Cincinnati Bengals
+31268,Allen Lazard,O,"['WR', 'W/R/T']",1,Q,New York Jets
+31301,Kyle Allen,O,['QB'],0,,Detroit Lions
+31320,Trent Sherfield Sr.,O,"['WR', 'W/R/T']",0,,Denver Broncos
+31394,Jeff Wilson,O,"['RB', 'W/R/T']",0,,San Francisco 49ers
+31517,Keith Kirkwood,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+31769,KhaDarel Hodge,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+31777,Malik Turner,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+31803,John Wolford,O,['QB'],0,,Jacksonville Jaguars
+31826,Jakob Johnson,O,"['RB', 'W/R/T']",0,,Houston Texans
+31833,Kyler Murray,O,['QB'],93,,Arizona Cardinals
+31838,Daniel Jones,O,['QB'],3,,Indianapolis Colts
+31840,T.J. Hockenson,O,"['TE', 'W/R/T']",98,,Minnesota Vikings
+31852,Noah Fant,O,"['TE', 'W/R/T']",1,,Cincinnati Bengals
+31856,Josh Jacobs,O,"['RB', 'W/R/T']",100,,Green Bay Packers
+31857,Hollywood Brown,O,"['WR', 'W/R/T']",17,Q,Kansas City Chiefs
+31868,Deebo Samuel,O,"['WR', 'W/R/T']",88,,Washington Commanders
+31874,Drew Lock,O,['QB'],0,,Seattle Seahawks
+31882,Irv Smith Jr.,O,"['TE', 'W/R/T']",0,,Houston Texans
+31883,A.J. Brown,O,"['WR', 'W/R/T']",100,Q,Philadelphia Eagles
+31884,Drew Sample,O,"['TE', 'W/R/T']",0,Q,Cincinnati Bengals
+31885,Miles Sanders,O,"['RB', 'W/R/T']",3,,Dallas Cowboys
+31888,Mecole Hardman,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+31896,DK Metcalf,O,"['WR', 'W/R/T']",97,,Pittsburgh Steelers
+31898,Diontae Johnson,O,"['WR', 'W/R/T']",2,,Cleveland Browns
+31901,Josh Oliver,O,"['TE', 'W/R/T']",0,,Minnesota Vikings
+31905,David Montgomery,O,"['RB', 'W/R/T']",96,,Detroit Lions
+31906,Devin Singletary,O,"['RB', 'W/R/T']",1,,New York Giants
+31908,Terry McLaurin,O,"['WR', 'W/R/T']",98,,Washington Commanders
+31925,Miles Boykin,O,"['WR', 'W/R/T']",0,Q,Chicago Bears
+31928,Dawson Knox,O,"['TE', 'W/R/T']",1,,Buffalo Bills
+31932,Will Grier,O,['QB'],0,,Dallas Cowboys
+31934,Alexander Mattison,O,"['RB', 'W/R/T', 'IR']",1,IR,Miami Dolphins
+31945,Justice Hill,O,"['RB', 'W/R/T']",4,,Baltimore Ravens
+31960,Tony Pollard,O,"['RB', 'W/R/T']",94,,Tennessee Titans
+31965,Jarrett Stidham,O,['QB'],0,,Denver Broncos
+31969,Foster Moreau,O,"['TE', 'W/R/T', 'IR']",0,PUP-P,New Orleans Saints
+31977,Matt Gay,K,['K'],15,,Washington Commanders
+31981,Hunter Renfrow,O,"['WR', 'W/R/T']",1,,Carolina Panthers
+31998,Easton Stick,O,['QB'],0,,Atlanta Falcons
+32003,Darius Slayton,O,"['WR', 'W/R/T']",2,,New York Giants
+32010,Gardner Minshew,O,['QB'],0,,Kansas City Chiefs
+32014,Trayveon Williams,O,"['RB', 'W/R/T']",0,,Cleveland Browns
+32018,Ty Johnson,O,"['RB', 'W/R/T']",1,,Buffalo Bills
+32019,Juwann Winfree,O,"['WR', 'W/R/T']",0,,Houston Texans
+32036,Travis Homer,O,"['RB', 'W/R/T']",0,Q,Chicago Bears
+32040,Scotty Miller,O,"['WR', 'W/R/T']",0,,Pittsburgh Steelers
+32066,Myles Gaskin,O,"['RB', 'W/R/T']",0,,Baltimore Ravens
+32123,Olamide Zaccheaus,O,"['WR', 'W/R/T']",0,,Chicago Bears
+32124,Alex Bachman,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+32138,Jake Browning,O,['QB'],0,,Cincinnati Bengals
+32174,Matthew Wright,K,['K'],0,,Carolina Panthers
+32187,Steven Sims,O,"['WR', 'W/R/T']",0,Q,Seattle Seahawks
+32221,Brett Rypien,O,['QB'],0,,Minnesota Vikings
+32225,Andrew Beck,O,"['RB', 'W/R/T']",0,,New York Jets
+32231,Jakobi Meyers,O,"['WR', 'W/R/T']",86,,Las Vegas Raiders
+32273,Stephen Carlson,O,"['TE', 'W/R/T']",0,,Chicago Bears
+32283,D.J. Montgomery,O,"['WR', 'W/R/T', 'IR']",0,IR,Indianapolis Colts
+32292,Ashton Dulin,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+32344,Alec Ingold,O,"['RB', 'W/R/T']",0,,Miami Dolphins
+32384,Joey Slye,K,['K'],0,,Tennessee Titans
+32415,Tyree Jackson,O,"['TE', 'W/R/T', 'IR']",0,IR,Washington Commanders
+32417,Chase McLaughlin,K,['K'],79,,Tampa Bay Buccaneers
+32418,David Sills,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+32438,Trenton Irwin,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+32442,Chris Myarick,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+32456,Donald Parham Jr.,O,"['TE', 'W/R/T', 'IR']",0,IR,Pittsburgh Steelers
+32488,Malik Taylor,O,"['WR', 'W/R/T']",0,,Detroit Lions
+32494,Lil'Jordan Humphrey,O,"['WR', 'W/R/T']",0,,New York Giants
+32523,Greg Dortch,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+32551,Matt Sokol,O,"['TE', 'W/R/T']",0,,Buffalo Bills
+32561,Tom Kennedy,O,"['WR', 'W/R/T']",0,,Detroit Lions
+32596,Craig Reynolds,O,"['RB', 'W/R/T']",0,,Detroit Lions
+32608,D'Ernest Johnson,O,"['RB', 'W/R/T']",0,,Baltimore Ravens
+32612,Gunner Olszewski,O,"['WR', 'W/R/T']",0,,New York Giants
+32671,Joe Burrow,O,['QB'],100,,Cincinnati Bengals
+32675,Tua Tagovailoa,O,['QB'],26,,Miami Dolphins
+32676,Justin Herbert,O,['QB'],87,,Los Angeles Chargers
+32685,Jerry Jeudy,O,"['WR', 'W/R/T']",89,,Cleveland Browns
+32687,CeeDee Lamb,O,"['WR', 'W/R/T']",100,,Dallas Cowboys
+32691,Jalen Reagor,O,"['WR', 'W/R/T']",0,Q,Los Angeles Chargers
+32692,Justin Jefferson,O,"['WR', 'W/R/T']",100,Q,Minnesota Vikings
+32695,Brandon Aiyuk,O,"['WR', 'W/R/T', 'IR']",55,PUP-P,San Francisco 49ers
+32696,Jordan Love,O,['QB'],78,Q,Green Bay Packers
+32702,Clyde Edwards-Helaire,O,"['RB', 'W/R/T']",0,,New Orleans Saints
+32703,Tee Higgins,O,"['WR', 'W/R/T']",100,,Cincinnati Bengals
+32704,Michael Pittman Jr.,O,"['WR', 'W/R/T']",60,,Indianapolis Colts
+32705,D'Andre Swift,O,"['RB', 'W/R/T']",92,,Chicago Bears
+32711,Jonathan Taylor,O,"['RB', 'W/R/T']",100,,Indianapolis Colts
+32712,Laviska Shenault Jr.,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+32713,Cole Kmet,O,"['TE', 'W/R/T']",3,,Chicago Bears
+32716,KJ Hamler,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+32722,Cam Akers,O,"['RB', 'W/R/T']",0,,New Orleans Saints
+32723,Jalen Hurts,O,['QB'],100,,Philadelphia Eagles
+32725,J.K. Dobbins,O,"['RB', 'W/R/T']",83,,Denver Broncos
+32727,Van Jefferson,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+32732,A.J. Dillon,O,"['RB', 'W/R/T']",1,,Philadelphia Eagles
+32736,Antonio Gibson,O,"['RB', 'W/R/T']",1,,New England Patriots
+32746,Ke'Shawn Vaughn,O,"['RB', 'W/R/T']",0,,San Francisco 49ers
+32762,Devin Duvernay,O,"['WR', 'W/R/T']",0,Q,Chicago Bears
+32763,Darrynton Evans,O,"['RB', 'W/R/T', 'IR']",0,IR,Buffalo Bills
+32764,Josiah Deguara,O,"['TE', 'W/R/T']",0,,Arizona Cardinals
+32771,Dalton Keene,O,"['TE', 'W/R/T', 'IR']",0,IR,Houston Texans
+32775,Adam Trautman,O,"['TE', 'W/R/T']",0,,Denver Broncos
+32785,Harrison Bryant,O,"['TE', 'W/R/T']",0,,Houston Texans
+32788,Albert Okwuegbunam,O,"['TE', 'W/R/T']",0,,Las Vegas Raiders
+32803,Colby Parkinson,O,"['TE', 'W/R/T']",0,,Los Angeles Rams
+32814,DeeJay Dallas,O,"['RB', 'W/R/T']",0,,Arizona Cardinals
+32831,Tyler Johnson,O,"['WR', 'W/R/T']",0,,New York Jets
+32835,Collin Johnson,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+32836,Quintez Cephus,O,"['WR', 'W/R/T']",0,,Houston Texans
+32843,Darnell Mooney,O,"['WR', 'W/R/T']",41,Q,Atlanta Falcons
+32846,K.J. Osborn,O,"['WR', 'W/R/T']",0,,Washington Commanders
+32857,Donovan Peoples-Jones,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+32858,Tyler Bass,K,['K'],30,Q,Buffalo Bills
+32860,Charlie Woerner,O,"['TE', 'W/R/T']",0,,Atlanta Falcons
+32871,James Proche II,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+32877,Isaiah Hodgins,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+32887,Jauan Jennings,O,"['WR', 'W/R/T']",84,Q,San Francisco 49ers
+32901,Ben DiNucci,O,['QB'],0,,Atlanta Falcons
+32921,Stephen Sullivan,O,"['TE', 'W/R/T', 'IR']",0,O,Carolina Panthers
+32943,Andre Baccellia,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+32948,Cody White,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+32993,Tyler Huntley,O,['QB'],0,,Cleveland Browns
+33088,Jonathan Ward,O,"['RB', 'W/R/T']",0,,New York Giants
+33100,Rico Dowdle,O,"['RB', 'W/R/T']",19,,Carolina Panthers
+33101,Sean McKeon,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+33109,Marquez Callaway,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+33113,Juwan Johnson,O,"['TE', 'W/R/T']",1,,New Orleans Saints
+33151,Giovanni Ricci,O,"['TE', 'W/R/T']",0,,Minnesota Vikings
+33168,Scotty Washington,O,"['TE', 'W/R/T']",0,,Baltimore Ravens
+33171,Mitchell Wilcox,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+33199,JaMycal Hasty,O,"['RB', 'W/R/T']",0,,New England Patriots
+33235,Patrick Taylor Jr.,O,"['RB', 'W/R/T', 'IR']",0,IR,San Francisco 49ers
+33253,Trishton Jackson,O,"['WR', 'W/R/T', 'IR']",0,IR,Arizona Cardinals
+33258,Bryce Perkins,O,['QB'],0,,Carolina Panthers
+33265,Salvon Ahmed,O,"['RB', 'W/R/T', 'IR']",0,IR,Indianapolis Colts
+33286,Tyler Mabry,O,"['TE', 'W/R/T', 'IR']",0,IR,Carolina Panthers
+33329,Lawrence Cager,O,"['TE', 'W/R/T']",0,,Washington Commanders
+33348,Nick Westbrook-Ikhine,O,"['WR', 'W/R/T']",1,,Miami Dolphins
+33349,Kristian Wilkerson,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+33351,Mason Kinsey,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+33357,Reggie Gilliam,O,"['RB', 'W/R/T']",0,,Buffalo Bills
+33367,Dominique Dafney,O,"['TE', 'W/R/T']",0,,Carolina Panthers
+33376,Chris Blair,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+33389,Trevor Lawrence,O,['QB'],48,,Jacksonville Jaguars
+33390,Zach Wilson,O,['QB'],0,,Miami Dolphins
+33391,Trey Lance,O,['QB'],0,,Los Angeles Chargers
+33392,Kyle Pitts Sr.,O,"['TE', 'W/R/T']",65,,Atlanta Falcons
+33393,Ja'Marr Chase,O,"['WR', 'W/R/T']",100,,Cincinnati Bengals
+33394,Jaylen Waddle,O,"['WR', 'W/R/T']",94,,Miami Dolphins
+33398,DeVonta Smith,O,"['WR', 'W/R/T']",96,Q,Philadelphia Eagles
+33399,Justin Fields,O,['QB'],88,,New York Jets
+33403,Mac Jones,O,['QB'],0,Q,San Francisco 49ers
+33412,Najee Harris,O,"['RB', 'W/R/T', 'IR']",56,NFI-A,Los Angeles Chargers
+33413,Travis Etienne Jr.,O,"['RB', 'W/R/T']",84,,Jacksonville Jaguars
+33415,Rashod Bateman,O,"['WR', 'W/R/T']",33,,Baltimore Ravens
+33422,Elijah Moore,O,"['WR', 'W/R/T']",1,,Buffalo Bills
+33423,Javonte Williams,O,"['RB', 'W/R/T']",64,,Dallas Cowboys
+33437,Rondale Moore,O,"['WR', 'W/R/T', 'IR']",0,IR,Minnesota Vikings
+33443,Pat Freiermuth,O,"['TE', 'W/R/T']",15,,Pittsburgh Steelers
+33444,Dee Eskridge,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+33445,Tutu Atwell,O,"['WR', 'W/R/T']",1,,Los Angeles Rams
+33447,Terrace Marshall,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+33452,Kyle Trask,O,['QB'],0,,Tampa Bay Buccaneers
+33455,Davis Mills,O,['QB'],0,,Houston Texans
+33465,Joshua Palmer,O,"['WR', 'W/R/T']",14,,Buffalo Bills
+33469,Hunter Long,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+33470,Dyami Brown,O,"['WR', 'W/R/T']",2,,Jacksonville Jaguars
+33471,Tommy Tremble,O,"['TE', 'W/R/T', 'IR']",0,PUP-P,Carolina Panthers
+33476,Trey Sermon,O,"['RB', 'W/R/T']",0,,Pittsburgh Steelers
+33477,Nico Collins,O,"['WR', 'W/R/T']",100,,Houston Texans
+33495,Michael Carter,O,"['RB', 'W/R/T']",0,,Arizona Cardinals
+33497,Dez Fitzpatrick,O,"['WR', 'W/R/T', 'IR']",0,IR,Los Angeles Chargers
+33500,Amon-Ra St. Brown,O,"['WR', 'W/R/T']",100,,Detroit Lions
+33507,Kene Nwangwu,O,"['RB', 'W/R/T']",0,,New York Jets
+33508,Rhamondre Stevenson,O,"['RB', 'W/R/T']",78,Q,New England Patriots
+33512,John Bates,O,"['TE', 'W/R/T']",0,,Washington Commanders
+33514,Chuba Hubbard,O,"['RB', 'W/R/T']",98,,Carolina Panthers
+33515,Kylen Granson,O,"['TE', 'W/R/T']",0,,Philadelphia Eagles
+33519,Tylan Wallace,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+33529,Jacob Harris,O,"['WR', 'W/R/T']",0,Q,Tampa Bay Buccaneers
+33533,Luke Farrell,O,"['TE', 'W/R/T']",0,,San Francisco 49ers
+33535,Brevin Jordan,O,"['TE', 'W/R/T', 'IR']",0,IR,Houston Texans
+33537,Evan McPherson,K,['K'],74,,Cincinnati Bengals
+33538,Kenneth Gainwell,O,"['RB', 'W/R/T']",1,,Pittsburgh Steelers
+33545,Ihmir Smith-Marsette,O,"['WR', 'W/R/T']",0,,New York Giants
+33550,Noah Gray,O,"['TE', 'W/R/T']",2,,Kansas City Chiefs
+33556,Zach Davidson,O,"['TE', 'W/R/T']",0,,Buffalo Bills
+33567,Simi Fehoko,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+33569,Cornell Powell,O,"['WR', 'W/R/T']",0,,Houston Texans
+33571,Avery Williams,O,"['WR', 'RB', 'W/R/T']",0,,Philadelphia Eagles
+33582,Elijah Mitchell,O,"['RB', 'W/R/T']",1,,Kansas City Chiefs
+33584,Gary Brightwell,O,"['RB', 'W/R/T']",0,,Cincinnati Bengals
+33599,Demetric Felton,O,"['RB', 'W/R/T']",0,,Washington Commanders
+33605,Khalil Herbert,O,"['RB', 'W/R/T']",1,Q,Indianapolis Colts
+33606,Sam Ehlinger,O,['QB'],0,,Denver Broncos
+33637,Ben Skowronek,O,"['WR', 'W/R/T']",0,Q,Pittsburgh Steelers
+33642,Kawaan Baker,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+33644,Jermar Jefferson,O,"['RB', 'W/R/T']",0,,Tennessee Titans
+33649,Tim Jones,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+33705,Kenny Yeboah,O,"['TE', 'W/R/T', 'IR']",0,IR,Detroit Lions
+33706,Jaret Patterson,O,"['RB', 'W/R/T']",0,,Los Angeles Chargers
+33710,Brandon Smith,O,"['WR', 'W/R/T']",0,,New York Jets
+33729,Feleipe Franks,O,"['TE', 'W/R/T']",0,,Atlanta Falcons
+33745,Austin Trammell,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+33774,Brock Wright,O,"['TE', 'W/R/T']",0,,Detroit Lions
+33798,Deon Jackson,O,"['RB', 'W/R/T']",0,,Detroit Lions
+33803,Shane Zylstra,O,"['TE', 'W/R/T']",0,,Detroit Lions
+33819,Quintin Morris,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+33879,Shane Buechele,O,['QB'],0,,Buffalo Bills
+33891,Jack Stoll,O,"['TE', 'W/R/T']",0,,New Orleans Saints
+33901,Adam Prentice,O,"['RB', 'W/R/T']",0,,Denver Broncos
+33928,Michael Bandy,O,"['WR', 'W/R/T']",0,,Denver Broncos
+33932,Sal Cannella,O,"['TE', 'W/R/T']",0,,Cleveland Browns
+33936,Michael Jacobson,O,"['TE', 'W/R/T']",0,,New Orleans Saints
+33950,Nikola Kalinic,O,"['TE', 'W/R/T']",0,,Atlanta Falcons
+33963,Drake London,O,"['WR', 'W/R/T']",100,,Atlanta Falcons
+33965,Garrett Wilson,O,"['WR', 'W/R/T']",99,,New York Jets
+33966,Chris Olave,O,"['WR', 'W/R/T']",90,,New Orleans Saints
+33967,Jameson Williams,O,"['WR', 'W/R/T']",94,,Detroit Lions
+33971,Jahan Dotson,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+33973,Treylon Burks,O,"['WR', 'W/R/T', 'IR']",0,IR,Tennessee Titans
+33975,Kenny Pickett,O,['QB'],0,Q,Cleveland Browns
+33989,Christian Watson,O,"['WR', 'W/R/T', 'IR']",5,PUP-P,Green Bay Packers
+33991,Breece Hall,O,"['RB', 'W/R/T']",98,,New York Jets
+33996,Kenneth Walker III,O,"['RB', 'W/R/T']",98,,Seattle Seahawks
+33998,Wan'Dale Robinson,O,"['WR', 'W/R/T']",9,,New York Giants
+33999,John Metchie III,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+34005,Tyquan Thornton,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+34007,George Pickens,O,"['WR', 'W/R/T']",95,,Dallas Cowboys
+34008,Alec Pierce,O,"['WR', 'W/R/T']",4,,Indianapolis Colts
+34009,Skyy Moore,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+34010,Trey McBride,O,"['TE', 'W/R/T']",100,,Arizona Cardinals
+34019,James Cook,O,"['RB', 'W/R/T']",99,,Buffalo Bills
+34027,Velus Jones Jr.,O,"['WR', 'RB', 'W/R/T']",0,,New Orleans Saints
+34029,Jelani Woods,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+34030,Desmond Ridder,O,['QB'],0,,Cincinnati Bengals
+34036,Greg Dulcich,O,"['TE', 'W/R/T']",0,,New York Giants
+34042,Malik Willis,O,['QB'],0,,Green Bay Packers
+34044,Jalen Tolbert,O,"['WR', 'W/R/T']",1,,Dallas Cowboys
+34047,Rachaad White,O,"['RB', 'W/R/T']",44,Q,Tampa Bay Buccaneers
+34049,Tyrion Davis-Price,O,"['RB', 'W/R/T']",0,,Green Bay Packers
+34054,Brian Robinson Jr.,O,"['RB', 'W/R/T']",89,,Washington Commanders
+34055,David Bell,O,"['WR', 'W/R/T', 'IR']",0,NFI-A,Cleveland Browns
+34057,Jeremy Ruckert,O,"['TE', 'W/R/T']",0,,New York Jets
+34062,Cade Otton,O,"['TE', 'W/R/T']",12,,Tampa Bay Buccaneers
+34063,Dameon Pierce,O,"['RB', 'W/R/T']",2,,Houston Texans
+34068,Daniel Bellinger,O,"['TE', 'W/R/T']",0,,New York Giants
+34078,Zamir White,O,"['RB', 'W/R/T']",1,,Las Vegas Raiders
+34081,Erik Ezukanma,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+34083,Pierre Strong Jr.,O,"['RB', 'W/R/T']",0,,Cleveland Browns
+34084,Charlie Kolar,O,"['TE', 'W/R/T']",0,,Baltimore Ravens
+34085,Jake Ferguson,O,"['TE', 'W/R/T']",82,,Dallas Cowboys
+34087,Hassan Haskins,O,"['RB', 'W/R/T']",0,,Los Angeles Chargers
+34088,Romeo Doubs,O,"['WR', 'W/R/T']",11,,Green Bay Packers
+34093,Bailey Zappe,O,['QB'],0,,Kansas City Chiefs
+34094,Calvin Austin III,O,"['WR', 'W/R/T']",2,Q,Pittsburgh Steelers
+34095,Isaiah Likely,O,"['TE', 'W/R/T']",25,Q,Baltimore Ravens
+34099,Chig Okonkwo,O,"['TE', 'W/R/T']",17,,Tennessee Titans
+34100,Sam Howell,O,['QB'],0,,Minnesota Vikings
+34104,Khalil Shakir,O,"['WR', 'W/R/T']",76,Q,Buffalo Bills
+34105,Cole Turner,O,"['TE', 'W/R/T']",0,,Washington Commanders
+34107,Tyler Allgeier,O,"['RB', 'W/R/T']",28,,Atlanta Falcons
+34112,Jerome Ford,O,"['RB', 'W/R/T']",30,,Cleveland Browns
+34118,Montrell Washington,O,"['WR', 'W/R/T']",0,,New York Giants
+34120,Kyren Williams,O,"['RB', 'W/R/T']",100,,Los Angeles Rams
+34125,Ty Chandler,O,"['RB', 'W/R/T']",0,,Minnesota Vikings
+34126,Teagan Quitoriano,O,"['TE', 'W/R/T']",0,,Atlanta Falcons
+34133,James Mitchell,O,"['TE', 'W/R/T']",0,,Carolina Panthers
+34139,Kevin Harris,O,"['RB', 'W/R/T']",0,,Jacksonville Jaguars
+34147,Jalen Nailor,O,"['WR', 'W/R/T']",1,Q,Minnesota Vikings
+34148,Drew Ogletree,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+34152,Tyler Badie,O,"['RB', 'W/R/T']",0,,Denver Broncos
+34154,Grant Calcaterra,O,"['TE', 'W/R/T']",0,,Philadelphia Eagles
+34157,Keaontay Ingram,O,"['RB', 'W/R/T', 'IR']",0,IR,Kansas City Chiefs
+34163,Connor Heyward,O,"['TE', 'W/R/T']",0,,Pittsburgh Steelers
+34169,John FitzPatrick,O,"['TE', 'W/R/T']",0,,Green Bay Packers
+34174,Ko Kieft,O,"['TE', 'W/R/T']",0,,Tampa Bay Buccaneers
+34183,Nick Muse,O,"['TE', 'W/R/T']",0,,Philadelphia Eagles
+34185,Bo Melton,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+34189,Dareke Young,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+34197,Chris Oladokun,O,['QB'],0,,Kansas City Chiefs
+34203,Skylar Thompson,O,['QB'],0,,Pittsburgh Steelers
+34206,Brittain Brown,O,"['RB', 'W/R/T']",0,,Chicago Bears
+34207,Isiah Pacheco,O,"['RB', 'W/R/T']",94,,Kansas City Chiefs
+34214,Samori Toure,O,"['WR', 'W/R/T']",0,,Chicago Bears
+34218,Brock Purdy,O,['QB'],96,,San Francisco 49ers
+34242,Kevin Austin Jr.,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+34261,Tyler Goodson,O,"['RB', 'W/R/T']",0,Q,Indianapolis Colts
+34300,Thomas Odukoya,O,"['TE', 'W/R/T']",0,,Tennessee Titans
+34310,Ronnie Rivers,O,"['RB', 'W/R/T']",0,Q,Los Angeles Rams
+34319,Tay Martin,O,"['WR', 'W/R/T']",0,,Washington Commanders
+34320,Jordan Mason,O,"['RB', 'W/R/T']",86,,Minnesota Vikings
+34330,Lance McCutcheon,O,"['WR', 'W/R/T']",0,,Pittsburgh Steelers
+34344,Cameron Dicker,K,['K'],99,,Los Angeles Chargers
+34356,Irvin Charles,O,"['WR', 'W/R/T', 'IR']",0,PUP-P,New York Jets
+34357,Bam Knight,O,"['RB', 'W/R/T']",0,,Arizona Cardinals
+34374,Jake Tonges,O,"['TE', 'W/R/T']",0,,San Francisco 49ers
+34378,Britain Covey,O,"['WR', 'W/R/T']",0,,Los Angeles Rams
+34447,Jaylen Warren,O,"['RB', 'W/R/T']",89,,Pittsburgh Steelers
+34451,Julius Chestnut,O,"['RB', 'W/R/T']",0,,Tennessee Titans
+34476,Kendric Pryor,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+34489,Zaire Mitchell-Paden,O,"['TE', 'W/R/T']",0,,Baltimore Ravens
+34513,Tanner Conner,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+34534,Braylon Sanders,O,"['WR', 'W/R/T']",0,,Washington Commanders
+34543,Cole Fotheringham,O,"['TE', 'W/R/T']",0,,New England Patriots
+34551,Sincere McCormick,O,"['RB', 'W/R/T']",0,,Las Vegas Raiders
+34569,Kaden Davis,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+34571,Brandon Johnson,O,"['WR', 'W/R/T']",0,,Pittsburgh Steelers
+34579,Jalen Virgil,O,"['WR', 'W/R/T', 'IR']",0,IR,Buffalo Bills
+34592,Dennis Houston,O,"['WR', 'W/R/T']",0,Q,Tampa Bay Buccaneers
+34594,Aaron Shampklin,O,"['RB', 'W/R/T']",0,,Miami Dolphins
+34596,Seth Green,O,"['TE', 'W/R/T']",0,,New Orleans Saints
+34610,Malik Davis,O,"['RB', 'W/R/T']",0,,Dallas Cowboys
+34617,Raheem Blackshear,O,"['RB', 'W/R/T']",0,,Carolina Panthers
+34625,Tucker Fisk,O,"['TE', 'W/R/T']",0,,Los Angeles Chargers
+34637,Stone Smartt,O,"['TE', 'W/R/T']",0,,New York Jets
+34654,Lucas Krull,O,"['TE', 'W/R/T']",0,,Denver Broncos
+34657,Parker Romo,K,['K'],0,,New England Patriots
+34659,Rashid Shaheed,O,"['WR', 'W/R/T']",54,,New Orleans Saints
+34665,Jashaun Corbin,O,"['RB', 'W/R/T']",0,,Atlanta Falcons
+34709,KaVontae Turpin,O,"['WR', 'W/R/T']",2,,Dallas Cowboys
+34712,Maurice Alexander,O,"['WR', 'W/R/T']",0,,Chicago Bears
+40029,Bryce Young,O,['QB'],25,,Carolina Panthers
+40030,C.J. Stroud,O,['QB'],73,,Houston Texans
+40039,Zay Flowers,O,"['WR', 'W/R/T']",96,,Baltimore Ravens
+40040,Anthony Richardson Sr.,O,['QB'],10,,Indianapolis Colts
+40041,Jaxon Smith-Njigba,O,"['WR', 'W/R/T']",99,,Seattle Seahawks
+40042,Jordan Addison,O,"['WR', 'W/R/T']",85,SUSP,Minnesota Vikings
+40048,Dalton Kincaid,O,"['TE', 'W/R/T']",85,,Buffalo Bills
+40051,Quentin Johnston,O,"['WR', 'W/R/T']",11,Q,Los Angeles Chargers
+40055,Bijan Robinson,O,"['RB', 'W/R/T']",100,,Atlanta Falcons
+40059,Jahmyr Gibbs,O,"['RB', 'W/R/T']",100,,Detroit Lions
+40061,Luke Schoonmaker,O,"['TE', 'W/R/T']",0,Q,Dallas Cowboys
+40063,Jayden Reed,O,"['WR', 'W/R/T']",82,Q,Green Bay Packers
+40064,Sam LaPorta,O,"['TE', 'W/R/T']",99,,Detroit Lions
+40065,Michael Mayer,O,"['TE', 'W/R/T']",1,,Las Vegas Raiders
+40068,Will Levis,O,"['QB', 'IR']",0,IR,Tennessee Titans
+40073,Jonathan Mingo,O,"['WR', 'W/R/T']",0,D,Dallas Cowboys
+40074,Luke Musgrave,O,"['TE', 'W/R/T']",0,,Green Bay Packers
+40075,Zach Charbonnet,O,"['RB', 'W/R/T']",81,,Seattle Seahawks
+40078,Brenton Strange,O,"['TE', 'W/R/T']",20,,Jacksonville Jaguars
+40084,Rashee Rice,O,"['WR', 'W/R/T']",94,,Kansas City Chiefs
+40090,Marvin Mims Jr.,O,"['WR', 'W/R/T']",37,,Denver Broncos
+40093,Cedric Tillman,O,"['WR', 'W/R/T']",16,Q,Cleveland Browns
+40094,Darnell Washington,O,"['TE', 'W/R/T']",0,,Pittsburgh Steelers
+40095,Tank Bigsby,O,"['RB', 'W/R/T']",70,,Jacksonville Jaguars
+40096,Hendon Hooker,O,['QB'],0,,Detroit Lions
+40097,Tank Dell,O,"['WR', 'W/R/T', 'IR']",3,PUP-P,Houston Texans
+40101,Cameron Latu,O,"['TE', 'W/R/T']",0,,Philadelphia Eagles
+40102,Tucker Kraft,O,"['TE', 'W/R/T']",91,,Green Bay Packers
+40108,Kendre Miller,O,"['RB', 'W/R/T']",3,,New Orleans Saints
+40114,Tre Tucker,O,"['WR', 'W/R/T']",1,,Las Vegas Raiders
+40118,De'Von Achane,O,"['RB', 'W/R/T']",100,Q,Miami Dolphins
+40119,Tyjae Spears,O,"['RB', 'W/R/T']",42,Q,Tennessee Titans
+40121,Michael Wilson,O,"['WR', 'W/R/T']",2,,Arizona Cardinals
+40126,Josh Downs,O,"['WR', 'W/R/T']",69,Q,Indianapolis Colts
+40128,Jalin Hyatt,O,"['WR', 'W/R/T']",0,,New York Giants
+40129,Jake Moody,K,['K'],5,,San Francisco 49ers
+40133,Derius Davis,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+40138,Aidan O'Connell,O,['QB'],0,,Las Vegas Raiders
+40141,Tyler Scott,O,"['WR', 'W/R/T']",0,,Chicago Bears
+40144,Jake Haener,O,['QB'],0,,New Orleans Saints
+40153,Stetson Bennett IV,O,['QB'],0,,Los Angeles Rams
+40158,Charlie Jones,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+40159,Chad Ryland,K,['K'],1,,Arizona Cardinals
+40162,Roschon Johnson,O,"['RB', 'W/R/T']",10,Q,Chicago Bears
+40164,Davis Allen,O,"['TE', 'W/R/T']",0,,Los Angeles Rams
+40165,Israel Abanikanda,O,"['RB', 'W/R/T']",0,,Green Bay Packers
+40167,Justin Shorter,O,"['TE', 'W/R/T']",0,,Las Vegas Raiders
+40168,Puka Nacua,O,"['WR', 'W/R/T']",100,,Los Angeles Rams
+40169,Evan Hull,O,"['RB', 'W/R/T']",0,,Pittsburgh Steelers
+40173,Sean Clifford,O,['QB'],0,,Green Bay Packers
+40180,Will Mallory,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+40182,Josh Whyle,O,"['TE', 'W/R/T']",0,,Tennessee Titans
+40188,Clayton Tune,O,['QB'],0,,Arizona Cardinals
+40193,Payne Durham,O,"['TE', 'W/R/T']",0,,Tampa Bay Buccaneers
+40195,Dorian Thompson-Robinson,O,['QB'],0,,Philadelphia Eagles
+40196,Chase Brown,O,"['RB', 'W/R/T']",99,,Cincinnati Bengals
+40198,Eric Gray,O,"['RB', 'W/R/T', 'IR']",0,PUP-P,New York Giants
+40201,Dontayvion Wicks,O,"['WR', 'W/R/T']",1,Q,Green Bay Packers
+40211,Andrei Iosivas,O,"['WR', 'W/R/T']",1,,Cincinnati Bengals
+40220,Tanner McKee,O,['QB'],0,Q,Philadelphia Eagles
+40222,DeMario Douglas,O,"['WR', 'W/R/T']",11,,New England Patriots
+40223,Trey Palmer,O,"['WR', 'W/R/T']",0,Q,Tampa Bay Buccaneers
+40224,Kayshon Boutte,O,"['WR', 'W/R/T']",1,,New England Patriots
+40226,Elijah Higgins,O,"['TE', 'W/R/T']",0,,Arizona Cardinals
+40231,Chris Rodriguez Jr.,O,"['RB', 'W/R/T']",2,,Washington Commanders
+40232,Xavier Hutchinson,O,"['WR', 'W/R/T']",0,,Houston Texans
+40234,Parker Washington,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+40240,Deuce Vaughn,O,"['RB', 'W/R/T']",0,,Dallas Cowboys
+40242,A.T. Perry,O,"['WR', 'W/R/T']",0,,Denver Broncos
+40251,Grant DuBose,O,"['WR', 'W/R/T']",0,Q,Buffalo Bills
+40255,Zack Kuntz,O,"['TE', 'W/R/T']",0,,New York Jets
+40257,Jalen Brooks,O,"['WR', 'W/R/T']",0,,Dallas Cowboys
+40260,Lew Nichols,O,"['RB', 'W/R/T']",0,,Pittsburgh Steelers
+40261,Brayden Willis,O,"['TE', 'W/R/T']",0,,San Francisco 49ers
+40267,Kenny McIntosh,O,"['RB', 'W/R/T', 'IR']",0,IR,Seattle Seahawks
+40279,Ronnie Bell,O,"['WR', 'W/R/T']",0,,Detroit Lions
+40290,Malik Cunningham,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+40296,Blake Grupe,K,['K'],1,,New Orleans Saints
+40299,Adrian Martinez,O,['QB'],0,,New York Jets
+40308,Malik Knowles,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+40311,Kazmeir Allen,O,"['WR', 'RB', 'W/R/T']",0,,Washington Commanders
+40313,Mitchell Tinsley,O,"['WR', 'W/R/T']",1,,Cincinnati Bengals
+40322,Thayer Thomas,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+40335,Ben Sims,O,"['TE', 'W/R/T']",0,,Green Bay Packers
+40346,Joel Wilson,O,"['TE', 'W/R/T']",0,,Chicago Bears
+40354,Pokey Wilson,O,"['WR', 'W/R/T']",0,,New York Jets
+40358,Elijah Dotson,O,"['RB', 'W/R/T']",0,,Atlanta Falcons
+40374,Elijah Cooks,O,"['WR', 'W/R/T']",0,Q,Philadelphia Eagles
+40399,Xavier Smith,O,"['WR', 'W/R/T']",0,,Los Angeles Rams
+40400,Dresser Winn,O,['QB'],0,,Los Angeles Rams
+40407,Brycen Tremayne,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+40420,Carlos Washington Jr.,O,"['RB', 'W/R/T']",0,Q,Atlanta Falcons
+40430,Emari Demercado,O,"['RB', 'W/R/T']",0,,Arizona Cardinals
+40433,Blake Whiteheart,O,"['TE', 'W/R/T']",0,,Cleveland Browns
+40445,Malik Heath,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+40452,Jake Bobo,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+40458,Matt Landers,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+40474,Jacob Saylors,O,"['RB', 'W/R/T']",0,,Detroit Lions
+40491,Shedrick Jackson,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+40496,Andre Szmyt,K,['K'],0,,Cleveland Browns
+40504,Tyson Bagent,O,['QB'],0,,Chicago Bears
+40519,Brady Russell,O,"['RB', 'TE', 'W/R/T']",0,,Seattle Seahawks
+40529,Bryce Ford-Wheaton,O,"['WR', 'W/R/T', 'IR']",0,IR,New York Giants
+40533,Tommy DeVito,O,['QB'],0,,New York Giants
+40539,Zavier Scott,O,"['RB', 'W/R/T']",0,,Minnesota Vikings
+40545,Jason Brownlee,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+40548,Xavier Gipson,O,"['WR', 'W/R/T']",0,Q,New York Jets
+40550,E.J. Jenkins,O,"['TE', 'W/R/T']",0,,Philadelphia Eagles
+40553,T.J. Luther,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+40570,Deneric Prince,O,"['RB', 'W/R/T', 'IR']",0,IR,New England Patriots
+40571,Nikko Remigio,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+40625,Chris Brooks,O,"['RB', 'W/R/T']",0,,Green Bay Packers
+40629,Julian Hill,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+40630,Tyrell Shavers,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+40631,Jordan Mims,O,"['RB', 'W/R/T']",0,,Tennessee Titans
+40637,Johnny Lumpkin,O,"['TE', 'W/R/T']",0,,Green Bay Packers
+40639,Owen Wright,O,"['RB', 'W/R/T']",0,,Tampa Bay Buccaneers
+40641,Keaton Mitchell,O,"['RB', 'W/R/T']",3,,Baltimore Ravens
+40643,Travis Vokolek,O,"['TE', 'W/R/T']",0,,Arizona Cardinals
+40671,Rakim Jarrett,O,"['WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+40676,Ryan Miller,O,"['WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+40680,Tanner Taula,O,"['TE', 'W/R/T']",0,,Tampa Bay Buccaneers
+40696,Jaleel McLaughlin,O,"['RB', 'W/R/T']",2,,Denver Broncos
+40702,Nate Adkins,O,"['TE', 'W/R/T', 'IR']",0,O,Denver Broncos
+40707,Emanuel Wilson,O,"['RB', 'W/R/T']",1,,Green Bay Packers
+40721,Xazavian Valladay,O,"['RB', 'W/R/T']",0,,Minnesota Vikings
+40728,Jesse Matthews,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+40737,Dylan Drummond,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+40742,Sean Tucker,O,"['RB', 'W/R/T']",2,,Tampa Bay Buccaneers
+40748,Ellis Merriweather,O,"['RB', 'W/R/T', 'IR']",0,O,Green Bay Packers
+40774,Jalen Cropper,O,"['WR', 'W/R/T']",0,,Dallas Cowboys
+40778,Princeton Fant,O,"['TE', 'W/R/T']",0,,Dallas Cowboys
+40780,Hunter Luepke,O,"['RB', 'W/R/T']",0,,Dallas Cowboys
+40782,John Stephens Jr.,O,"['TE', 'W/R/T']",0,,Dallas Cowboys
+40791,Lucky Jackson,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+40819,Brandon Aubrey,K,['K'],99,,Dallas Cowboys
+40835,Jake Bates,K,['K'],98,,Detroit Lions
+40873,Charlie Smyth,K,['K'],0,,New Orleans Saints
+40874,Dante Miller,O,"['RB', 'W/R/T']",0,,New York Giants
+40875,Bo Nix,O,['QB'],96,,Denver Broncos
+40877,Xavier Worthy,O,"['WR', 'W/R/T']",96,,Kansas City Chiefs
+40878,Brock Bowers,O,"['TE', 'W/R/T']",100,,Las Vegas Raiders
+40881,Drake Maye,O,['QB'],81,,New England Patriots
+40883,Brian Thomas Jr.,O,"['WR', 'W/R/T']",100,,Jacksonville Jaguars
+40889,Michael Penix Jr.,O,['QB'],28,,Atlanta Falcons
+40890,Xavier Legette,O,"['WR', 'W/R/T']",8,,Carolina Panthers
+40892,Ricky Pearsall,O,"['WR', 'W/R/T']",86,,San Francisco 49ers
+40893,Marvin Harrison Jr.,O,"['WR', 'W/R/T']",98,,Arizona Cardinals
+40896,Jayden Daniels,O,['QB'],100,,Washington Commanders
+40899,Malik Nabers,O,"['WR', 'W/R/T']",100,Q,New York Giants
+40900,Caleb Williams,O,['QB'],81,,Chicago Bears
+40901,Rome Odunze,O,"['WR', 'W/R/T']",90,,Chicago Bears
+40905,J.J. McCarthy,O,['QB'],67,,Minnesota Vikings
+40908,Ladd McConkey,O,"['WR', 'W/R/T']",100,,Los Angeles Chargers
+40911,Keon Coleman,O,"['WR', 'W/R/T']",48,,Buffalo Bills
+40914,Ja'Lynn Polk,O,"['WR', 'W/R/T']",0,Q,New England Patriots
+40915,Adonai Mitchell,O,"['WR', 'W/R/T']",3,,Indianapolis Colts
+40926,Jonathon Brooks,O,"['RB', 'W/R/T', 'IR']",2,PUP-R,Carolina Panthers
+40931,Ben Sinnott,O,"['TE', 'W/R/T']",1,,Washington Commanders
+40944,Malachi Corley,O,"['WR', 'W/R/T']",0,,New York Jets
+40952,Roman Wilson,O,"['WR', 'W/R/T']",2,,Pittsburgh Steelers
+40954,Jalen McMillan,O,"['WR', 'W/R/T']",12,D,Tampa Bay Buccaneers
+40958,Trey Benson,O,"['RB', 'W/R/T']",31,,Arizona Cardinals
+40959,Tip Reiman,O,"['TE', 'W/R/T']",0,,Arizona Cardinals
+40962,Blake Corum,O,"['RB', 'W/R/T']",9,,Los Angeles Rams
+40964,Luke McCaffrey,O,"['WR', 'W/R/T']",1,,Washington Commanders
+40971,MarShawn Lloyd,O,"['RB', 'W/R/T']",5,Q,Green Bay Packers
+40974,Jermaine Burton,O,"['WR', 'W/R/T']",0,Q,Cincinnati Bengals
+40978,Jared Wiley,O,"['TE', 'W/R/T']",0,,Kansas City Chiefs
+40980,Ray Davis,O,"['RB', 'W/R/T']",32,,Buffalo Bills
+40981,Braelon Allen,O,"['RB', 'W/R/T']",26,,New York Jets
+40982,Javon Baker,O,"['WR', 'W/R/T']",0,Q,New England Patriots
+40987,Cade Stover,O,"['TE', 'W/R/T']",0,,Houston Texans
+40989,Erick All Jr.,O,"['TE', 'W/R/T', 'IR']",0,PUP-P,Cincinnati Bengals
+40991,Devontez Walker,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+40993,Bucky Irving,O,"['RB', 'W/R/T']",100,,Tampa Bay Buccaneers
+40995,Ja'Tavion Sanders,O,"['TE', 'W/R/T']",2,,Carolina Panthers
+40996,Jacob Cowing,O,"['WR', 'W/R/T']",0,Q,San Francisco 49ers
+40998,Isaac Guerendo,O,"['RB', 'W/R/T']",31,,San Francisco 49ers
+41001,AJ Barner,O,"['TE', 'W/R/T']",0,,Seattle Seahawks
+41002,Will Shipley,O,"['RB', 'W/R/T']",7,,Philadelphia Eagles
+41003,Theo Johnson,O,"['TE', 'W/R/T']",4,,New York Giants
+41006,Sione Vaki,O,"['RB', 'W/R/T']",0,,Detroit Lions
+41009,Troy Franklin,O,"['WR', 'W/R/T']",1,,Denver Broncos
+41010,Jaylen Wright,O,"['RB', 'W/R/T']",19,,Miami Dolphins
+41016,Jamari Thrash,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+41019,Audric Estime,O,"['RB', 'W/R/T']",1,,Denver Broncos
+41030,Ainias Smith,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+41031,Isaiah Davis,O,"['RB', 'W/R/T']",1,Q,New York Jets
+41033,Rasheen Ali,O,"['RB', 'W/R/T']",0,,Baltimore Ravens
+41041,Keilan Robinson,O,"['RB', 'W/R/T']",0,,Philadelphia Eagles
+41043,Spencer Rattler,O,['QB'],2,,New Orleans Saints
+41045,Bub Means,O,"['WR', 'W/R/T', 'IR']",0,IR,New Orleans Saints
+41046,Anthony Gould,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+41048,Tyrone Tracy Jr.,O,"['RB', 'W/R/T']",89,,New York Giants
+41052,Kimani Vidal,O,"['RB', 'W/R/T']",0,,Los Angeles Chargers
+41054,Dylan Laube,O,"['RB', 'W/R/T']",0,,Las Vegas Raiders
+41058,Malik Washington,O,"['WR', 'W/R/T']",1,,Miami Dolphins
+41060,Joe Milton III,O,['QB'],0,,Dallas Cowboys
+41062,Cam Little,K,['K'],29,,Jacksonville Jaguars
+41064,Jawhar Jordan,O,"['RB', 'W/R/T']",0,,Houston Texans
+41065,Jha'Quan Jackson,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+41066,Tanner McLachlan,O,"['TE', 'W/R/T']",0,,Cincinnati Bengals
+41069,Devin Leary,O,['QB'],0,,Baltimore Ravens
+41074,Casey Washington,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+41075,Jase McClellan,O,"['RB', 'W/R/T']",0,,Tampa Bay Buccaneers
+41079,Tejhaun Palmer,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+41081,Joshua Karty,K,['K'],5,,Los Angeles Rams
+41083,Jordan Whittington,O,"['WR', 'W/R/T']",1,,Los Angeles Rams
+41087,Ryan Flournoy,O,"['WR', 'W/R/T']",0,,Dallas Cowboys
+41089,Johnny Wilson,O,"['WR', 'W/R/T']",0,Q,Philadelphia Eagles
+41093,Will Reichard,K,['K'],6,,Minnesota Vikings
+41097,Devaughn Vele,O,"['WR', 'W/R/T']",1,,New Orleans Saints
+41098,Brenden Rice,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+41099,Cornelius Johnson,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+41104,Tahj Washington,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+41106,Jaheim Bell,O,"['TE', 'W/R/T']",0,,New England Patriots
+41120,Devin Culp,O,"['TE', 'W/R/T']",0,,Tampa Bay Buccaneers
+41130,Michael Pratt,O,"['QB', 'IR']",0,PUP-R,Tampa Bay Buccaneers
+41133,Carter Bradley,O,['QB'],0,,San Francisco 49ers
+41135,John Rhys Plumlee,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+41147,Jaylen Johnson,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+41188,Mason Tipton,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+41193,Cody Schrader,O,"['RB', 'W/R/T']",0,,Los Angeles Rams
+41195,Terique Owens,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+41202,Xavier Weaver,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+41205,Jeshaun Jones,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+41220,Austin Reed,O,['QB'],0,,Chicago Bears
+41231,JaQuae Jackson,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+41233,Colson Yankoff,O,"['TE', 'W/R/T']",0,,Washington Commanders
+41234,Michael Wiley,O,"['RB', 'W/R/T']",0,,Kansas City Chiefs
+41238,Sam Hartman,O,['QB'],0,,Washington Commanders
+41243,Frank Gore Jr.,O,"['RB', 'W/R/T']",0,,Buffalo Bills
+41247,Steven Stilianos,O,"['TE', 'W/R/T']",0,,Detroit Lions
+41250,Emory Jones,O,"['QB', 'IR']",0,IR,Atlanta Falcons
+41251,Bryce Oliver,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+41261,Chris Collier,O,"['RB', 'W/R/T']",0,,Las Vegas Raiders
+41262,Dayton Wade,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+41271,Emani Bailey,O,"['RB', 'W/R/T']",0,,Carolina Panthers
+41274,Xavier Johnson,O,"['WR', 'W/R/T', 'IR']",0,IR,Houston Texans
+41292,Jack Plummer,O,['QB'],0,,Carolina Panthers
+41293,Jalen Coker,O,"['WR', 'W/R/T']",2,Q,Carolina Panthers
+41300,Kameron Johnson,O,"['WR', 'W/R/T']",0,Q,Tampa Bay Buccaneers
+41312,Harrison Mevis,K,['K'],0,,New York Jets
+41322,Ian Wheeler,O,"['RB', 'W/R/T']",0,,Chicago Bears
+41344,George Holani,O,"['RB', 'W/R/T']",0,,Seattle Seahawks
+41352,Jack Westover,O,"['TE', 'W/R/T']",0,,New England Patriots
+41353,Cam Grandy,O,"['TE', 'W/R/T']",0,,Cincinnati Bengals
+41363,Treyton Welch,O,"['TE', 'W/R/T']",0,,New Orleans Saints
+41368,Mason Pline,O,"['TE', 'W/R/T', 'IR']",0,IR,New Orleans Saints
+41371,Brevyn Spann-Ford,O,"['TE', 'W/R/T']",0,Q,Dallas Cowboys
+41373,McCallan Castles,O,"['TE', 'W/R/T']",0,,Los Angeles Rams
+41377,Kendall Milton,O,"['RB', 'W/R/T']",0,,Cincinnati Bengals
+41388,Blake Watson,O,"['RB', 'W/R/T']",0,,Denver Broncos
+41397,Thomas Yassmin,O,"['TE', 'W/R/T']",0,,Los Angeles Chargers
+41421,Isaiah Williams,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+41451,Julian Hicks,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+41453,Drake Stoops,O,"['WR', 'W/R/T']",0,SUSP,Los Angeles Rams
+41455,Neal Johnson,O,"['TE', 'W/R/T']",0,,New York Jets
+41463,Messiah Swinson,O,"['TE', 'W/R/T']",0,,Green Bay Packers
+41464,Carson Steele,O,"['RB', 'W/R/T']",0,,Kansas City Chiefs
+41476,Kedon Slovis,O,['QB'],0,,Houston Texans
+41479,Jason Bean,O,['QB'],0,,Indianapolis Colts
+41480,British Brooks,O,"['RB', 'W/R/T']",0,,Houston Texans
+41499,Spencer Shrader,K,['K'],0,,Indianapolis Colts
+41502,Cole Burgess,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+41508,Kevin Foelsch,O,"['TE', 'W/R/T']",0,,Pittsburgh Steelers
+41512,Shawn Bowman,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+41556,Baylor Cupp,O,"['TE', 'W/R/T']",0,,Baltimore Ravens
+41562,Qadir Ismail,O,"['TE', 'W/R/T']",0,,Las Vegas Raiders
+41662,David Martin-Robinson,O,"['TE', 'W/R/T']",0,,Tennessee Titans
+41675,Brenden Bates,O,"['TE', 'W/R/T']",0,,Cleveland Browns
+41686,Jude McAtamney,K,['K'],0,,New York Giants
+41687,John Jiles,O,"['WR', 'W/R/T']",0,,New England Patriots
+41692,Hayden Rucci,O,"['TE', 'W/R/T']",0,,Miami Dolphins
+41713,Terrell Jennings,O,"['RB', 'W/R/T']",0,,New England Patriots
+41738,Geor'Quarius Spivey,O,"['TE', 'W/R/T']",0,,Kansas City Chiefs
+41777,Ajou Ajou,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+41782,Lenny Krieg,K,['K'],0,,Atlanta Falcons
+41786,Cam Ward,O,['QB'],25,,Tennessee Titans
+41791,Ashton Jeanty,O,"['RB', 'W/R/T']",100,,Las Vegas Raiders
+41793,Tetairoa McMillan,O,"['WR', 'W/R/T']",92,Q,Carolina Panthers
+41795,Colston Loveland,O,"['TE', 'W/R/T']",76,,Chicago Bears
+41799,Tyler Warren,O,"['TE', 'W/R/T']",81,,Indianapolis Colts
+41804,Emeka Egbuka,O,"['WR', 'W/R/T']",77,,Tampa Bay Buccaneers
+41807,Omarion Hampton,O,"['RB', 'W/R/T']",97,,Los Angeles Chargers
+41808,Matthew Golden,O,"['WR', 'W/R/T']",79,,Green Bay Packers
+41810,Jaxson Dart,O,['QB'],5,,New York Giants
+41819,Jayden Higgins,O,"['WR', 'W/R/T']",34,,Houston Texans
+41823,TreVeyon Henderson,O,"['RB', 'W/R/T']",93,,New England Patriots
+41824,Luther Burden III,O,"['WR', 'W/R/T']",23,,Chicago Bears
+41825,Tyler Shough,O,['QB'],3,,New Orleans Saints
+41827,Mason Taylor,O,"['TE', 'W/R/T']",9,,New York Jets
+41831,Terrance Ferguson,O,"['TE', 'W/R/T']",2,Q,Los Angeles Rams
+41835,Elijah Arroyo,O,"['TE', 'W/R/T']",6,,Seattle Seahawks
+41840,Tre' Harris,O,"['WR', 'W/R/T']",17,Q,Los Angeles Chargers
+41843,Jack Bech,O,"['WR', 'W/R/T']",11,,Las Vegas Raiders
+41845,RJ Harvey,O,"['RB', 'W/R/T']",94,,Denver Broncos
+41851,Savion Williams,O,"['WR', 'W/R/T']",0,Q,Green Bay Packers
+41859,Tai Felton,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+41860,Pat Bryant,O,"['WR', 'W/R/T']",3,,Denver Broncos
+41861,Dillon Gabriel,O,['QB'],1,,Cleveland Browns
+41864,Kyle Williams,O,"['WR', 'W/R/T']",14,Q,New England Patriots
+41865,Isaac TeSlaa,O,"['WR', 'W/R/T']",3,,Detroit Lions
+41877,Harold Fannin Jr.,O,"['TE', 'W/R/T']",1,,Cleveland Browns
+41881,Kaleb Johnson,O,"['RB', 'W/R/T']",92,,Pittsburgh Steelers
+41882,Jalen Milroe,O,['QB'],2,,Seattle Seahawks
+41885,Jaylin Noel,O,"['WR', 'W/R/T']",2,,Houston Texans
+41891,Jalen Royals,O,"['WR', 'W/R/T']",3,Q,Kansas City Chiefs
+41892,Dont'e Thornton Jr.,O,"['WR', 'W/R/T']",4,,Las Vegas Raiders
+41896,Arian Smith,O,"['WR', 'W/R/T']",0,,New York Jets
+41900,Bhayshul Tuten,O,"['RB', 'W/R/T']",37,,Jacksonville Jaguars
+41902,Woody Marks,O,"['RB', 'W/R/T']",5,,Houston Texans
+41903,Chimere Dike,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+41904,Elic Ayomanor,O,"['WR', 'W/R/T']",2,,Tennessee Titans
+41905,Gunnar Helm,O,"['TE', 'W/R/T']",0,,Tennessee Titans
+41907,Dylan Sampson,O,"['RB', 'W/R/T']",28,,Cleveland Browns
+41913,Trevor Etienne,O,"['RB', 'W/R/T']",1,,Carolina Panthers
+41917,Jordan Watkins,O,"['WR', 'W/R/T']",0,Q,San Francisco 49ers
+41919,Jarquez Hunter,O,"['RB', 'W/R/T']",3,,Los Angeles Rams
+41920,Jaylin Lane,O,"['WR', 'W/R/T']",0,,Washington Commanders
+41922,Cam Skattebo,O,"['RB', 'W/R/T']",75,,New York Giants
+41930,Shedeur Sanders,O,['QB'],6,Q,Cleveland Browns
+41933,Jordan James,O,"['RB', 'W/R/T']",1,Q,San Francisco 49ers
+41935,Jaydon Blue,O,"['RB', 'W/R/T']",31,,Dallas Cowboys
+41937,DJ Giddens,O,"['RB', 'W/R/T']",2,,Indianapolis Colts
+41944,KeAndre Lambert-Smith,O,"['WR', 'W/R/T']",1,,Los Angeles Chargers
+41949,Mitchell Evans,O,"['TE', 'W/R/T']",0,,Carolina Panthers
+41951,Oronde Gadsden,O,"['TE', 'W/R/T']",1,,Los Angeles Chargers
+41952,Tory Horton,O,"['WR', 'W/R/T']",2,Q,Seattle Seahawks
+41959,Jackson Hawes,O,"['TE', 'W/R/T']",0,,Buffalo Bills
+41961,Robbie Ouzts,O,"['RB', 'TE', 'W/R/T']",0,,Seattle Seahawks
+41964,Cam Miller,O,['QB'],0,,Las Vegas Raiders
+41968,Riley Leonard,O,['QB'],0,,Indianapolis Colts
+41969,Ollie Gordon II,O,"['RB', 'W/R/T']",7,,Miami Dolphins
+41971,Kyle McCord,O,['QB'],0,,Philadelphia Eagles
+41972,Devin Neal,O,"['RB', 'W/R/T']",1,Q,New Orleans Saints
+41975,Graham Mertz,O,['QB'],0,,Houston Texans
+41980,Andy Borregales,K,['K'],0,,New England Patriots
+41983,Tahj Brooks,O,"['RB', 'W/R/T']",2,,Cincinnati Bengals
+41986,Kalel Mullings,O,"['RB', 'W/R/T']",0,,Tennessee Titans
+41988,Tyler Loop,K,['K'],11,,Baltimore Ravens
+41989,Will Howard,O,['QB'],0,Q,Pittsburgh Steelers
+41994,Gavin Bartholomew,O,"['TE', 'W/R/T', 'IR']",0,PUP-P,Minnesota Vikings
+41999,Jimmy Horn Jr.,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+42000,LaJohntay Wester,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+42001,Tommy Mellott,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+42004,Thomas Fidone II,O,"['TE', 'W/R/T']",0,,New York Giants
+42006,Moliki Matavao,O,"['TE', 'W/R/T']",0,,New Orleans Saints
+42007,LeQuint Allen Jr.,O,"['RB', 'W/R/T']",0,,Jacksonville Jaguars
+42009,Kurtis Rourke,O,"['QB', 'IR']",0,NFI-A,San Francisco 49ers
+42010,Jacory Croskey-Merritt,O,"['RB', 'W/R/T']",28,,Washington Commanders
+42012,Brashard Smith,O,"['RB', 'W/R/T']",3,,Kansas City Chiefs
+42015,Damien Martinez,O,"['RB', 'W/R/T']",0,,Seattle Seahawks
+42018,Phil Mafah,O,"['RB', 'W/R/T']",0,,Dallas Cowboys
+42020,Kaden Prather,O,"['WR', 'W/R/T', 'IR']",0,IR,Buffalo Bills
+42025,Kyle Monangai,O,"['RB', 'W/R/T']",3,Q,Chicago Bears
+42027,Caleb Lohner,O,"['TE', 'W/R/T']",0,,Denver Broncos
+42030,Tez Johnson,O,"['WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+42032,Junior Bergen,O,"['WR', 'W/R/T']",0,,San Francisco 49ers
+42035,Konata Mumpfield,O,"['WR', 'W/R/T']",0,,Los Angeles Rams
+42037,Quinn Ewers,O,['QB'],0,,Miami Dolphins
+42041,Luke Lachey,O,"['TE', 'W/R/T']",0,,Houston Texans
+42042,Ricky White III,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+42043,Dominic Lovett,O,"['WR', 'W/R/T']",0,,Detroit Lions
+42047,JP Richardson,O,"['WR', 'W/R/T']",0,Q,Chicago Bears
+42054,Rashod Owens,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+42055,Jamoi Mayes,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+42057,Jordan Moore,O,"['WR', 'W/R/T']",0,,Cincinnati Bengals
+42058,Payton Thorne,O,['QB'],0,,Cincinnati Bengals
+42060,Hal Presley,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+42062,Stephen Gosnell,O,"['WR', 'W/R/T']",0,,Buffalo Bills
+42063,Keleki Latu,O,"['TE', 'W/R/T']",0,,Buffalo Bills
+42071,Courtney Jackson,O,"['WR', 'W/R/T']",0,,Denver Broncos
+42072,Joaquin Davis,O,"['WR', 'W/R/T']",0,,Denver Broncos
+42073,Jerjuan Newton,O,"['WR', 'W/R/T']",0,,Denver Broncos
+42075,Max Brosmer,O,['QB'],0,,Minnesota Vikings
+42079,DJ Uiagalelei,O,['QB'],0,,Los Angeles Chargers
+42084,Connor Bazelak,O,['QB'],0,,Tampa Bay Buccaneers
+42086,Josh Williams,O,"['RB', 'W/R/T']",0,,Tampa Bay Buccaneers
+42089,Will Sheppard,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+42091,Garrett Greene,O,"['QB', 'WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+42092,Ahmani Marshall,O,"['RB', 'W/R/T']",0,,Cleveland Browns
+42100,Bryson Green,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+42101,Oscar Cardenas,O,"['TE', 'W/R/T']",0,,Arizona Cardinals
+42104,Luke Grimm,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+42107,Mac Dalena,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+42111,Elijhah Badger,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+42113,Elijah Young,O,"['RB', 'W/R/T']",0,,Buffalo Bills
+42117,Jake Briningstool,O,"['TE', 'W/R/T']",0,Q,Kansas City Chiefs
+42120,Landon Parker,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+42122,Stevo Klotz,O,"['TE', 'W/R/T']",0,,Los Angeles Chargers
+42125,Maddux Trujillo,K,['K'],0,,Indianapolis Colts
+42126,Ulysses Bentley IV,O,"['RB', 'W/R/T']",0,,Indianapolis Colts
+42130,Coleman Owen,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+42132,Tyler Kahmann,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+42133,Blayne Taylor,O,"['WR', 'W/R/T']",0,,Indianapolis Colts
+42139,Raheim Sanders,O,"['RB', 'W/R/T']",0,,Los Angeles Chargers
+42150,Josh Kelly,O,"['WR', 'W/R/T']",0,,Dallas Cowboys
+42151,Traeshon Holden,O,"['WR', 'W/R/T']",0,,Dallas Cowboys
+42152,Tyler Neville,O,"['TE', 'W/R/T']",0,,Dallas Cowboys
+42153,Rivaldo Fairweather,O,"['TE', 'W/R/T']",0,,Dallas Cowboys
+42160,Nate Noel,O,"['RB', 'W/R/T']",0,,Indianapolis Colts
+42161,Theo Wease Jr.,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+42162,Andrew Armstrong,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+42163,AJ Henning,O,"['WR', 'W/R/T']",0,,Miami Dolphins
+42167,Jalin Conyers,O,"['TE', 'W/R/T', 'IR']",0,IR,Miami Dolphins
+42173,Montrell Johnson Jr.,O,"['RB', 'W/R/T']",0,,Philadelphia Eagles
+42180,Silas Bolden,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+42185,Nick Nash,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+42186,Joshua Simon,O,"['TE', 'W/R/T']",0,,Atlanta Falcons
+42187,Quincy Skinner Jr.,O,"['WR', 'W/R/T']",0,,Atlanta Falcons
+42194,Beaux Collins,O,"['WR', 'W/R/T']",0,,New York Giants
+42196,Nathan Carter,O,"['RB', 'W/R/T']",0,,Atlanta Falcons
+42199,Jordan Bly,O,"['WR', 'W/R/T']",0,,New York Giants
+42200,Dalen Cambre,O,"['WR', 'W/R/T']",0,,New York Giants
+42201,Da'Quan Felton,O,"['WR', 'W/R/T']",0,,New York Giants
+42202,Nate McCollum,O,"['WR', 'W/R/T']",0,,Arizona Cardinals
+42204,Patrick Herbert,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+42205,Seth Henigan,O,['QB'],0,,Jacksonville Jaguars
+42210,Chandler Brayboy,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+42211,John Copenhaver,O,"['TE', 'W/R/T']",0,,Jacksonville Jaguars
+42212,Cam Camper,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+42214,Ja'Quinden Jackson,O,"['RB', 'W/R/T']",0,,Jacksonville Jaguars
+42217,Eli Pancol,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+42223,Quentin Skinner,O,"['WR', 'W/R/T']",0,,New York Jets
+42226,Donovan Edwards,O,"['RB', 'W/R/T']",0,,New York Jets
+42229,Brady Cook,O,['QB'],0,,New York Jets
+42233,Jamaal Pritchett,O,"['WR', 'W/R/T']",0,,New York Jets
+42235,Anthony Tyus III,O,"['RB', 'W/R/T']",0,,Seattle Seahawks
+42238,Jackson Meeks,O,"['WR', 'W/R/T']",0,,Detroit Lions
+42240,Amar Johnson,O,"['RB', 'W/R/T']",0,,Green Bay Packers
+42243,Caden Prieskorn,O,"['TE', 'W/R/T']",0,,Denver Broncos
+42245,Kye Robichaux,O,"['RB', 'W/R/T', 'IR']",0,IR,Detroit Lions
+42246,Jakobie Keeney-James,O,"['WR', 'W/R/T']",0,,Detroit Lions
+42254,Jalen White,O,"['RB', 'W/R/T', 'IR']",0,IR,Green Bay Packers
+42255,Dontae Fleming,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+42258,Robert Lewis,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+42259,Jacolby George,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+42262,Ryan Fitzgerald,K,['K'],0,,Carolina Panthers
+42266,Bryson Nesbit,O,"['TE', 'W/R/T']",0,,Minnesota Vikings
+42271,Tre Stewart,O,"['RB', 'W/R/T']",0,,Minnesota Vikings
+42273,Kayron Lynch-Adams,O,"['RB', 'W/R/T']",0,,Carolina Panthers
+42274,Bryce Pierre,O,"['TE', 'W/R/T']",0,,Carolina Panthers
+42275,JJ Galbreath,O,"['TE', 'W/R/T']",0,,Pittsburgh Steelers
+42278,Ke'Shawn Williams,O,"['WR', 'W/R/T']",0,,Pittsburgh Steelers
+42284,Lan Larison,O,"['RB', 'W/R/T', 'IR']",0,IR,New England Patriots
+42290,Gee Scott Jr.,O,"['TE', 'W/R/T']",0,,New England Patriots
+42291,CJ Dippre,O,"['TE', 'W/R/T']",0,,New England Patriots
+42293,Brock Lampe,O,"['RB', 'W/R/T', 'IR']",0,IR,New England Patriots
+42296,Efton Chism III,O,"['WR', 'W/R/T']",1,Q,New England Patriots
+42316,Tru Edwards,O,"['WR', 'W/R/T']",0,,Los Angeles Rams
+42322,Brennan Presley,O,"['WR', 'W/R/T']",0,,Los Angeles Rams
+42323,Mark Redman,O,"['TE', 'W/R/T']",0,,Los Angeles Rams
+42326,Mario Williams,O,"['WR', 'W/R/T', 'IR']",0,IR,Los Angeles Rams
+42329,Jordan Waters,O,"['RB', 'W/R/T']",0,,Los Angeles Rams
+42339,Jahmal Banks,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+42340,Xavier Guillory,O,"['WR', 'W/R/T']",0,,Baltimore Ravens
+42342,Moochie Dixon,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+42345,Marcus Yarns,O,"['RB', 'W/R/T']",0,,New Orleans Saints
+42351,Tyrone Broden,O,"['WR', 'W/R/T']",0,,Seattle Seahawks
+42353,Marshall Lang,O,"['TE', 'W/R/T']",0,,Seattle Seahawks
+42357,Jacardia Wright,O,"['RB', 'W/R/T']",0,,Seattle Seahawks
+42365,Daniel Jackson,O,"['WR', 'W/R/T']",0,,Houston Texans
+42368,Xavier Restrepo,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+42376,Darius Lassiter,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+42377,Dorian Singer,O,"['WR', 'W/R/T']",0,,Jacksonville Jaguars
+42379,Ben Sauls,K,['K'],0,,Pittsburgh Steelers
+42380,Ben Wooldridge,O,['QB'],0,,New England Patriots
+42385,Isaiah Neyor,O,"['WR', 'W/R/T']",0,,Green Bay Packers
+42389,Myles Price,O,"['WR', 'W/R/T']",0,,Minnesota Vikings
+42392,Quali Conley,O,"['RB', 'W/R/T']",0,,Cincinnati Bengals
+42400,Jahdae Walker,O,"['WR', 'W/R/T']",0,,Chicago Bears
+42403,Deion Hankins,O,"['RB', 'W/R/T', 'IR']",0,IR,Chicago Bears
+42404,Kobe Hudson,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+42417,Gage Larvadain,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+42420,Zach Horton,O,"['TE', 'W/R/T']",0,,Detroit Lions
+42430,Tre Watson,O,"['TE', 'W/R/T']",0,,Kansas City Chiefs
+42433,Carter Runyon,O,"['TE', 'W/R/T']",0,,Las Vegas Raiders
+42434,Ben Yurosek,O,"['TE', 'W/R/T']",0,,Minnesota Vikings
+42436,Jacoby Jones,O,"['WR', 'W/R/T']",0,,Washington Commanders
+42437,Jeremiah Webb,O,"['WR', 'W/R/T']",0,,New England Patriots
+42441,Micah Bernard,O,"['RB', 'W/R/T']",0,,New England Patriots
+42444,Antwane Wells Jr.,O,"['WR', 'W/R/T']",0,,New York Giants
+42446,Jermaine Terry II,O,"['TE', 'W/R/T']",0,,New York Giants
+42456,Dymere Miller,O,"['WR', 'W/R/T']",0,,New York Jets
+42458,Taylor Morin,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+42460,ShunDerrick Powell,O,"['RB', 'W/R/T']",0,,Philadelphia Eagles
+42464,Darius Cooper,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+42465,Nick Kallerup,O,"['TE', 'W/R/T']",0,,Seattle Seahawks
+42475,Kisean Johnson,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+42476,Max Mang,O,"['TE', 'W/R/T']",0,,Indianapolis Colts
+42482,Ja'Corey Brooks,O,"['WR', 'W/R/T']",0,,Washington Commanders
+42490,Jimmy Holiday,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+42497,Ja'seem Reed,O,"['WR', 'W/R/T']",0,,Carolina Panthers
+42508,Taylor Elgersma,O,['QB'],0,,Green Bay Packers
+42509,TJ Sheffield,O,"['WR', 'W/R/T']",0,,Tennessee Titans
+42511,Ketron Jackson Jr.,O,"['WR', 'W/R/T']",0,,Las Vegas Raiders
+42512,Key'Shawn Smith,O,"['WR', 'W/R/T']",0,,Kansas City Chiefs
+42516,Max Hurleman,O,"['RB', 'W/R/T']",0,,Pittsburgh Steelers
+42519,Dalevon Campbell,O,"['WR', 'W/R/T']",0,,Los Angeles Chargers
+42523,Drake Dabney,O,"['TE', 'W/R/T']",0,,Tennessee Titans
+42527,Kyrese Rowan,O,"['WR', 'W/R/T']",0,,Denver Broncos
+42530,Cade McDonald,O,"['WR', 'W/R/T']",0,,Cleveland Browns
+42531,Lucas Scott,O,"['RB', 'W/R/T']",0,,Baltimore Ravens
+42547,Mitch Van Vooren,O,"['TE', 'W/R/T']",0,,Cleveland Browns
+42548,Ife Adeyi,O,"['WR', 'W/R/T']",0,,Philadelphia Eagles
+42559,Mark McNamee,K,['K'],0,,Green Bay Packers
+42562,Toa Taua,O,"['RB', 'W/R/T']",0,,Cleveland Browns
+42564,Lawrance Toafili,O,"['RB', 'W/R/T']",0,,New York Jets
+42568,Jaden Smith,O,"['WR', 'W/R/T']",0,,Tampa Bay Buccaneers
+42571,Thomas Gordon,O,"['TE', 'W/R/T']",0,,Chicago Bears
+42587,Nay'Quan Wright,O,"['RB', 'W/R/T']",0,,Indianapolis Colts
+42592,Gunnar Oakes,O,"['TE', 'W/R/T']",0,,Detroit Lions
+42596,Shane Watts,O,"['RB', 'W/R/T']",0,,New England Patriots
+42597,Roderick Daniels Jr.,O,"['WR', 'W/R/T']",0,,New Orleans Saints
+42598,Isaiah Bond,O,"['WR', 'W/R/T']",1,,Cleveland Browns
+42602,Phil Lutz,O,"['WR', 'W/R/T']",0,,New England Patriots
+99001,Travis Hunter,O,"['WR', 'W/R/T']",89,Q,Jacksonville Jaguars
+100001,Atlanta,DT,['DEF'],1,,Atlanta Falcons
+100002,Buffalo,DT,['DEF'],79,,Buffalo Bills
+100003,Chicago,DT,['DEF'],8,,Chicago Bears
+100004,Cincinnati,DT,['DEF'],14,,Cincinnati Bengals
+100005,Cleveland,DT,['DEF'],13,,Cleveland Browns
+100006,Dallas,DT,['DEF'],19,,Dallas Cowboys
+100007,Denver,DT,['DEF'],99,,Denver Broncos
+100008,Detroit,DT,['DEF'],85,,Detroit Lions
+100009,Green Bay,DT,['DEF'],20,,Green Bay Packers
+100010,Tennessee,DT,['DEF'],1,,Tennessee Titans
+100011,Indianapolis,DT,['DEF'],1,,Indianapolis Colts
+100012,Kansas City,DT,['DEF'],89,,Kansas City Chiefs
+100013,Las Vegas,DT,['DEF'],2,,Las Vegas Raiders
+100014,Los Angeles,DT,['DEF'],27,,Los Angeles Rams
+100015,Miami,DT,['DEF'],4,,Miami Dolphins
+100016,Minnesota,DT,['DEF'],93,,Minnesota Vikings
+100017,New England,DT,['DEF'],15,,New England Patriots
+100018,New Orleans,DT,['DEF'],1,,New Orleans Saints
+100019,New York,DT,['DEF'],5,,New York Giants
+100020,New York,DT,['DEF'],34,,New York Jets
+100021,Philadelphia,DT,['DEF'],99,,Philadelphia Eagles
+100022,Arizona,DT,['DEF'],17,,Arizona Cardinals
+100023,Pittsburgh,DT,['DEF'],99,,Pittsburgh Steelers
+100024,Los Angeles,DT,['DEF'],64,,Los Angeles Chargers
+100025,San Francisco,DT,['DEF'],29,,San Francisco 49ers
+100026,Seattle,DT,['DEF'],31,,Seattle Seahawks
+100027,Tampa Bay,DT,['DEF'],7,,Tampa Bay Buccaneers
+100028,Washington,DT,['DEF'],24,,Washington Commanders
+100029,Carolina,DT,['DEF'],1,,Carolina Panthers
+100030,Jacksonville,DT,['DEF'],1,,Jacksonville Jaguars
+100033,Baltimore,DT,['DEF'],98,,Baltimore Ravens
+100034,Houston,DT,['DEF'],81,,Houston Texans
